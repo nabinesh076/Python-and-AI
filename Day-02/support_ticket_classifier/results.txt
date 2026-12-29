@@ -1,0 +1,36 @@
+DAY 02 - SUPPORT TICKET CLASSIFIER RESULTS
+
+Total Tickets: 5
+
+1. Login Problem
+Category: Account
+Priority: Medium
+Team: Account Support
+
+2. Payment Problem
+Category: Billing
+Priority: High
+Team: Billing Support
+
+3. Application Crash
+Category: Technical
+Priority: High
+Team: Technical Support
+
+4. Delivery Address Change
+Category: Account
+Priority: Low
+Team: Account Support
+
+5. Hacked Account
+Category: Security
+Priority: High
+Team: Security Support
+
+CONCLUSION:
+
+Both Zero-shot and Few-shot prompting
+successfully classified the support tickets.
+
+Few-shot prompting provided examples
+to guide the AI classification.

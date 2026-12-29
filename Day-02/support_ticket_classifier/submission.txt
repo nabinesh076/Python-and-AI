@@ -1,0 +1,27 @@
+AI SUPPORT TICKET CLASSIFIER
+
+1. Project Title:
+AI Support Ticket Classifier
+
+2. Objective:
+Classify customer support tickets using AI.
+
+3. Categories:
+Billing, Technical, Account
+
+4. Priority:
+High, Medium, Low
+
+5. Prompting Methods:
+Zero-shot Prompting
+Few-shot Prompting
+
+6. Output:
+Category, Priority, Assigned Team in JSON format.
+
+7. Results:
+To be updated after running the program.
+
+8. Conclusion:
+Compare Zero-shot and Few-shot prompting
+based on classification accuracy.

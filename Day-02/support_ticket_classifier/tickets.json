@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "message": "I cannot login to my account. It says invalid password.",
+    "category": "Account",
+    "priority": "Medium",
+    "team": "Account Support"
+  },
+  {
+    "id": 2,
+    "message": "My payment was deducted but my order is not confirmed.",
+    "category": "Billing",
+    "priority": "High",
+    "team": "Billing Support"
+  },
+  {
+    "id": 3,
+    "message": "The application crashes whenever I open it.",
+    "category": "Technical",
+    "priority": "High",
+    "team": "Technical Support"
+  },
+  {
+    "id": 4,
+    "message": "I want to change my delivery address.",
+    "category": "Account",
+    "priority": "Low",
+    "team": "Account Support"
+  },
+  {
+    "id": 5,
+    "message": "My account has been hacked and someone changed my password.",
+    "category": "Security",
+    "priority": "High",
+    "team": "Security Support"
+  }
+]
